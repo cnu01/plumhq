@@ -1,0 +1,89 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Upload Component Styling */
+.upload-form-item .ant-form-item-label {
+  padding-bottom: 4px;
+}
+
+.upload-form-item .ant-form-item-row {
+  display: block;
+}
+
+.upload-form-item .ant-form-item-control-input {
+  min-height: auto;
+}
+
+.upload-dragger.ant-upload-wrapper {
+  border: 2px dashed #e5e7eb !important;
+  border-radius: 12px !important;
+  background: #f9fafb !important;
+  transition: all 0.3s ease !important;
+}
+
+.upload-dragger .ant-upload-drag {
+  background: transparent !important;
+  border: none !important;
+}
+
+.upload-dragger:hover {
+  border-color: #a855f7 !important;
+  background: #faf5ff !important;
+}
+
+.upload-dragger .ant-upload-drag-container {
+  display: block !important;
+}
+
+.upload-dragger .ant-upload-drag-icon {
+  margin-bottom: 0 !important;
+}
+
+.upload-dragger .ant-upload-list {
+  margin-top: 12px;
+}
+
+/* Hide any error/validation icons that appear as purple dots */
+.upload-form-item .ant-form-item-feedback-icon,
+.upload-form-item .ant-form-item-feedback-icon-error,
+.upload-form-item .ant-form-item-feedback-icon-warning,
+.upload-form-item .ant-form-item-feedback-icon-success,
+.upload-form-item .ant-form-item-feedback-icon-validating {
+  display: none !important;
+}
